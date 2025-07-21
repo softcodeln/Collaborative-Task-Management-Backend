@@ -1,0 +1,24 @@
++---------------------+       +---------------------+
+|   Presentation /    |       |   External Services |
+|       API Layer     | ----> |    (Optional)       |
+| (Controllers, DTOs) |       |                     |
++---------------------+       +---------------------+
+          |
+          | Depends On
+          v
++---------------------+ Code  +---------------------+
+|   Application Layer | ----> |   Infrastructure    |
+|  (Services, Use     | Flow  |    Adapters         |
+|    Cases/Handlers)  |       | (Repositories, DB   |
++---------------------+       | Config, External    |
+          |                   | Calls, Security)    |
+          | Depends On        +---------------------+
+          v
++---------------------+
+|     Domain Layer    |
+|  (Entities, Value   |
+|    Objects, Domain  |
+|     Services)       |
++---------------------+
+
+
